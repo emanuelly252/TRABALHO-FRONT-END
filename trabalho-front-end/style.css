@@ -1,0 +1,72 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    
+    font-family: Arial, sans-serif;
+    background-color: #202329;
+    color: white;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.busca {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.busca input {
+    padding: 10px;
+    width: 300px;
+}
+.busca button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.conteudo {
+    display: flex;
+    gap: 20px;
+}
+
+.galeria {
+    flex: 3;
+}
+
+.favoritos {
+    flex: 1;
+    background-color: #3c3e44;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#lista-personagens{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+#lista-favoritos{
+    padding-left: 20px;
+}
+
+.card {
+    background-color: #3c3e44;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.card button {
+    margin-top: 10px;
+    cursor: pointer;
+}
